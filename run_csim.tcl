@@ -22,7 +22,7 @@ set COSIM true
 set selection "single"
 
 set projectName     prj_ssr_multistage_decimator
-set solutionName    solution_0
+set solutionName    solution_1
 
 
 # ------------------------------------------------------------
@@ -172,7 +172,8 @@ foreach testcase $Testcases {
         # the tool re-use the files used for C simulation
 
         # Run the Co-Simulation
-        cosim_design -rtl verilog -trace_level all
+        #cosim_design -rtl verilog -trace_level all
+        cosim_design -rtl verilog -trace_level all -tool xsim -wave_debug
 
         # -----------------------------------------------
         # Copy the co-simulatior report and log files to the testcase directory
